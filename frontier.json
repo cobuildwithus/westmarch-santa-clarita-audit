@@ -1,0 +1,12 @@
+{
+  "slug": "santa-clarita-audit",
+  "nodeId": "santa-clarita-audit",
+  "title": "Santa Clarita spending audit",
+  "shortLabel": "Santa Clarita audit",
+  "question": "Where does Santa Clarita's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-santa-clarita-audit",
+  "benchmarkToolsSha": null
+}
